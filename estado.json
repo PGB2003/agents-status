@@ -1,14 +1,14 @@
 {
-  "ultima_actualizacion": "2026-12-01",
+  "ultima_actualizacion": "2026-12-02",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-01",
-      "ultima_actividad": "Día 3 — ABDOMEN A FONDO. Issue #248 asignado. Racha: 0 (récord: 5) — ayer (#247, Día 2 Espalda+Bíceps) quedó sin cerrar, racha reiniciada a 0; secuencia continúa normal tras Día 2.",
+      "ultima_corrida": "2026-12-02",
+      "ultima_actividad": "Día C — CARDIO. Issue #252 asignado. Racha: 0 (récord: 5) — ayer (#248, Día 3 Abdomen a fondo) quedó sin cerrar, racha reiniciada a 0; secuencia continúa normal tras Día 3.",
       "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "2026-11-28",
-      "ultima_actualizacion": "2026-12-01",
+      "ultima_actualizacion": "2026-12-02",
       "ultimo_issue_depas": "https://github.com/PGB2003/personal-agents/issues/242"
     },
     "bickdata": {
