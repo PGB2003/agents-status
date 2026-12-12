@@ -7,8 +7,8 @@
       "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS. Issue #269 asignado. Racha: 1 (récord: 5) — ayer (#268, Día 1 Pecho+Tríceps) cerrado confirmado al fallo, sin deporte ni aviso de enfermedad/viaje; secuencia continúa normal tras Día 1.",
       "racha": 1,
       "cadencia": "diaria 7am + semanal depas",
-      "ultimo_scouting_depas": "2026-12-05",
-      "ultima_actualizacion": "2026-12-10",
+      "ultimo_scouting_depas": "auto-sanando (workflow_dispatch 2026-12-12 23:07 UTC, run 49038264266 — naho-depas.yml)",
+      "ultima_actualizacion": "2026-12-12",
       "ultimo_issue_depas": "https://github.com/PGB2003/personal-agents/issues/242"
     },
     "bickdata": {
