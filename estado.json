@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-13",
+  "ultima_actualizacion": "2026-12-14",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-13",
-      "ultima_actividad": "Día 3 — ABDOMEN A FONDO. Issue #272 asignado. Racha: 2 (récord: 5) — ayer (#269, Día 2 Espalda+Bíceps) cerrado confirmado (rutina parcial por cansancio), sin deporte ni aviso de enfermedad/viaje; secuencia continúa normal tras Día 2.",
-      "racha": 2,
+      "ultima_corrida": "2026-12-14",
+      "ultima_actividad": "Día C — CARDIO. Issue #276 asignado. Racha: 3 (récord: 5) — ayer (#272, Día 3 Abdomen a fondo) cerrado confirmado completo, sin deporte ni aviso de enfermedad/viaje; secuencia continúa normal tras Día 3.",
+      "racha": 3,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "auto-sanando (workflow_dispatch 2026-12-12 23:07 UTC, run 49038264266 — naho-depas.yml)",
       "ultima_actualizacion": "2026-12-13",
