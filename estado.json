@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-15",
+  "ultima_actualizacion": "2026-12-16",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-15",
-      "ultima_actividad": "Día 1 — PECHO + TRÍCEPS. Issue #277 asignado. Racha: 4 (récord: 5) — ayer (#276, Día C Cardio) cerrado confirmado: trote ligero ~350 kcal, sin suelo pélvico; sin deporte reactivo ni aviso de enfermedad/viaje; secuencia continúa normal tras Día C.",
-      "racha": 4,
+      "ultima_corrida": "2026-12-16",
+      "ultima_actividad": "Día 1 — PECHO + TRÍCEPS (repetido). Issue #278 asignado. Racha: 0 (récord: 5) — ayer (#277, Día 1 Pecho+Tríceps) quedó abierto sin comentarios, no se entrenó; racha reiniciada a 0 y se repite Día 1 sin avanzar la rotación.",
+      "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "auto-sanando (workflow_dispatch 2026-12-12 23:07 UTC, run 49038264266 — naho-depas.yml)",
       "ultima_actualizacion": "2026-12-13",
