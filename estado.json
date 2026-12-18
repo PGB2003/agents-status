@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-17",
+  "ultima_actualizacion": "2026-12-18",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-17",
-      "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS. Issue #279 asignado. Racha: 1 (récord: 5) — ayer (#278, Día 1 Pecho+Tríceps) se cerró completo, la rotación avanza normal a Día 2.",
-      "racha": 1,
+      "ultima_corrida": "2026-12-18",
+      "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS (se repite). Issue #283 asignado. Racha: 0 (récord: 5) — ayer (#279, Día 2 Espalda+Bíceps) quedó abierto sin confirmación, la racha se reinició y la secuencia no avanza.",
+      "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "auto-sanando (workflow_dispatch 2026-12-12 23:07 UTC, run 49038264266 — naho-depas.yml)",
       "ultima_actualizacion": "2026-12-13",
