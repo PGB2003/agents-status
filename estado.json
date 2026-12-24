@@ -1,10 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-23",
+  "ultima_actualizacion": "2026-12-24",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-23",
-      "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS (se repite, quinto intento). Issue #291 asignado. Racha: 0 (récord: 5) — el ciclo del 2026-12-22 no corrió (hueco en la automatización); el Issue #287 (2026-12-21) seguía abierto sin confirmación y se cerró hoy antes de continuar, la racha se reinició y la secuencia no avanza.",
+      "ultima_corrida": "2026-12-24",
+      "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS (se repite, sexto intento consecutivo). Issue #292 asignado. Racha: 0 (récord: 5) — el Issue #291 (2026-12-23) no se cerró, se cerró hoy antes de continuar y la racha se reinició.",
       "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "2026-12-19",
