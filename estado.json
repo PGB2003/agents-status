@@ -1,14 +1,14 @@
 {
-  "ultima_actualizacion": "2026-12-26",
+  "ultima_actualizacion": "2026-12-27",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-26",
-      "ultima_actividad": "Día 3 — ABDOMEN A FONDO. Issue #297 asignado. Racha: 1 (récord: 5) — el Issue #293 (2026-12-25) se cerró con Día 2 completado a medias (ejercicios 1-4), cuenta como actividad confirmada y avanza la secuencia.",
-      "racha": 1,
+      "ultima_corrida": "2026-12-27",
+      "ultima_actividad": "Día 3 — ABDOMEN A FONDO (repetición). Issue #299 asignado. Racha: 0 (récord: 5) — el Issue #297 (2026-12-26) quedó abierto sin confirmación, se reinició la racha y se repite Día 3.",
+      "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "2026-12-26",
-      "ultima_actualizacion": "2026-12-26",
+      "ultima_actualizacion": "2026-12-27",
       "ultimo_issue_depas": "https://github.com/PGB2003/personal-agents/issues/298"
     },
     "bickdata": {
