@@ -1,14 +1,14 @@
 {
-  "ultima_actualizacion": "2026-12-28",
+  "ultima_actualizacion": "2026-12-29",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2026-12-28",
-      "ultima_actividad": "Día 1 — PECHO + TRÍCEPS. Issue #300 asignado. Racha: 1 (récord: 5) — Issue #299 (2026-12-27, Día 3) cerrado completo + cardio nocturno extra; se saltó el Día C programado por pedido de Piero y se avanzó a Día 1.",
-      "racha": 1,
+      "ultima_corrida": "2026-12-29",
+      "ultima_actividad": "Día 2 — ESPALDA + BÍCEPS. Issue #301 asignado. Racha: 2 (récord: 5) — Issue #300 (2026-12-28, Día 1) cerrado completo (rutina al fallo + suelo pélvico).",
+      "racha": 2,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "2026-12-26",
-      "ultima_actualizacion": "2026-12-28",
+      "ultima_actualizacion": "2026-12-29",
       "ultimo_issue_depas": "https://github.com/PGB2003/personal-agents/issues/298"
     },
     "bickdata": {
