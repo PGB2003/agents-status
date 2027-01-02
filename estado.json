@@ -1,14 +1,14 @@
 {
-  "ultima_actualizacion": "2027-01-01",
+  "ultima_actualizacion": "2027-01-02",
   "agentes": {
     "personal": {
       "estado": "activo",
-      "ultima_corrida": "2027-01-01",
-      "ultima_actividad": "Día C — CARDIO. Issue #307 asignado. Racha: 1 (récord: 5) — Issue #306 (2026-12-31, Día 3) cerrado, completado a medias (4 de 7 ejercicios, sin suelo pélvico), cuenta como completado; secuencia avanza a cardio.",
-      "racha": 1,
+      "ultima_corrida": "2027-01-02",
+      "ultima_actividad": "Día C — CARDIO (repite). Issue #311 asignado. Racha: 0 (récord: 5) — Issue #307 (2027-01-01, Día C) quedó abierto sin comentarios; racha reiniciada a 0 y se repite el cardio.",
+      "racha": 0,
       "cadencia": "diaria 7am + semanal depas",
       "ultimo_scouting_depas": "2026-12-26",
-      "ultima_actualizacion": "2026-12-31",
+      "ultima_actualizacion": "2027-01-02",
       "ultimo_issue_depas": "https://github.com/PGB2003/personal-agents/issues/298"
     },
     "bickdata": {
